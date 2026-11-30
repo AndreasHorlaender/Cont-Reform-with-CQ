@@ -1,0 +1,73 @@
+name;sense;in_test;in_cond;best_known_primal;status;minlplib_tag;dual_bound;source_url;retrieval_date;stored_in_info_file;note
+chp_shorttermplan2c;min;False;False;;no_primal_known;dual_only;415236.6569000000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+gabriel05;max;False;False;;no_primal_known;dual_only;50.8075233900;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+gabriel06;max;False;False;;no_primal_known;dual_only;273.1351985000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+gabriel07;max;False;False;;no_primal_known;dual_only;227.9645034000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+gasprod_sarawak01;min;True;False;-32445.4049100000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+hvb11;min;True;False;46962.0000000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+lip;max;True;False;5685067.8770000003;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+mpbp_03;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_03.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_04;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_04.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_05;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_05.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_06;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_06.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_07;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_07.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_09;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_09.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_15;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_15.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_19;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_19.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_21;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_21.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_22;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_22.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_30;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_30.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_31;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_31.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_32;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_32.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_33;max;False;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_33.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_34;max;False;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_34.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_35;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_35.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_36;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_36.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_46;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_46.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+mpbp_47;max;True;False;;no_solution_listed;none;;https://www.minlplib.org/mpbp_47.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; empty dual row"
+nuclear104;min;False;False;;no_solution_listed;none;0.0;https://www.minlplib.org/nuclear104.html;2026-11-13;not_in_info_file;"not in minlplib.solu; instance page: empty primal row; dual rows 0 (SHOT), -1000000 (XPRESS), tighter value 0 recorded"
+nuclear10a;min;False;False;;no_primal_known;dual_only;-12.3336137600;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclear14;min;True;True;-1.1296874410;best_known;=best=;-1000000.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclear14a;min;True;True;-1.1296335260;best_known;=best=;-12.2408504600;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclear25;min;True;False;-1.1206570840;best_known;=best=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclear25a;min;True;True;-1.1207049480;best_known;=best=;-12.2695194700;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclear49;min;True;False;-1.1514165910;best_known;=best=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclear49a;min;True;True;-1.1514928920;best_known;=best=;-12.3589643500;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclearva;min;True;False;-1.0142311600;best_known;=best=;-1000000.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclearvb;min;True;False;-1.0313358550;best_known;=best=;-1000000.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclearvc;min;True;False;-1.0048471530;best_known;=best=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclearvd;min;True;False;-1.0416453830;best_known;=best=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclearve;min;True;False;-1.0376405430;best_known;=best=;-1000000.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+nuclearvf;min;True;False;-1.0240874550;best_known;=best=;-1000000.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+qapw;min;True;False;388214.0000000000;best_known;=best=;265817.6412000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+space25a;min;False;False;484.3286442000;best_known;=best=;142.3199964000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd15-04;min;True;False;205054.4585000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd15-04persp;min;True;True;205054.4585000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd20-04;min;True;True;347691.4105000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd20-04persp;min;True;True;347691.4105000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd25-04;min;True;False;300176.5637000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd25-04persp;min;True;True;300176.5637000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd25-08;min;True;True;472093.0780000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+sssd25-08persp;min;True;True;472093.0780000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+stockcycle;min;False;False;119948.6883000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+telecomsp_metro;min;True;False;8176400.0000000000;best_known;=best=;7535200.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+telecomsp_njlata;min;True;False;903900.0000000000;best_known;=best=;878249.7174000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+telecomsp_nor_sun;min;False;False;175675.6000000000;best_known;=best=;160504.2000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+telecomsp_pacbell;min;True;False;310340.0000000000;optimal;=opt=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+transswitch0057p;min;False;False;;no_primal_known;dual_only;0.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+transswitch0057r;min;False;False;;no_primal_known;dual_only;0.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+transswitch0300p;min;False;False;;no_primal_known;dual_only;0.0000000027;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+transswitch0300r;min;False;False;;no_primal_known;dual_only;0.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+transswitch2383wpp;min;False;False;;no_primal_known;dual_only;558251.6500000000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+transswitch2383wpr;min;False;False;;no_primal_known;dual_only;558251.6500000000;https://www.minlplib.org/minlplib.solu;2026-11-13;dual_only_in_info_file;
+wastepaper3;min;True;True;0.0189183680;best_known;=best=;0.0189182421;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+wastepaper4;min;True;True;0.0034791627;best_known;=best=;0.0034791395;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+wastepaper5;min;True;True;0.0008212037;best_known;=best=;0.0000236504;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+wastepaper6;min;True;True;0.0001263745;best_known;=best=;0.0000000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+waternd_blacksburg;min;False;False;118251.0932000000;best_known;=best=;107758.7460000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+waternd_fossiron;min;True;False;178494.1410000000;best_known;=best=;175664.3624000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+waternd_fosspoly0;min;True;False;70680507.9000000060;best_known;=best=;67559218.0900000036;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+waternd_fosspoly1;min;True;False;322922.2382000000;best_known;=best=;25578.5289600000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+waternd_hanoi;min;True;False;6109620.9000000004;best_known;=best=;5809007.6990000000;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+waternd_pescara;min;False;False;1837440.4099999999;best_known;=best=;1570815.6710000001;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
+waternd_shamir;min;True;False;419000.0000000000;best_known;=best=;;https://www.minlplib.org/minlplib.solu;2026-11-13;not_in_info_file;
