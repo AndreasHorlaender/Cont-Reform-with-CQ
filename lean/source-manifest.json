@@ -1,0 +1,22 @@
+{
+  "manuscript": "A Continuous Reformulation for MBNLPs Satisfying Constraint Qualifications",
+  "authors": [
+    "Andreas Horländer",
+    "Martin Schmidt",
+    "Johannes Thürauf"
+  ],
+  "date": "2026-12-08",
+  "repository_head": "230abd4e2108ea0d7f9456a9dc7425b40a82db06",
+  "source_sha256": {
+    "cont_reforms_w_cqs.tex": "ebe3eab3a900eccc5bf3ca5279e41a86e7a19f226191abdce06e94f5053eab95",
+    "problem_statement.tex": "f3eb24fd6a2d260e08b63921192758c8d8423f4a5c8c90eb42e9f52c2dac247b",
+    "constraint_qualifications.tex": "328dcadc19181389ac7a8e53c838cf6205c58ffded0e5c66ded88e94cbb10fff",
+    "kkt_conditions.tex": "683a25ca754870884b2b4ba3c088429f1bdbba084252aba5efba889e7fa3f25b",
+    "gdp.tex": "4dded575298299d2bbb1c2fb8f9ade56b1d6fadad5b4bb1382791c50ff97840b",
+    "abstract.tex": "3079ef4e67b552470e64e971f69318872b3a96a331f945196838f0df01b85b24",
+    "conclusion.tex": "c8ef42b3e208653a3e6469038e866701cfabb0fc7f7e7eafd207630058792689"
+  },
+  "lean": "v4.34.0",
+  "mathlib_revision": "5ed2965256430c3649e86755f9576b54eca72435",
+  "adapted_optlib_revision": "5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3"
+}

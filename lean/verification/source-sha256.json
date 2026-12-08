@@ -1,0 +1,20 @@
+{
+  "ContinuousReformulation.lean": "8c39b70ddaeb2a798d3d52650ed92401edb35b590acae79d3e02918df9480b9f",
+  "Audit.lean": "0fe6bd9924628136742bbc5ad0d4f2dc39066c1bd22876d4dca6841537c80120",
+  "lakefile.toml": "82cb8723b7b458bfca0b6a47a1acc90944f41d356d1a157a77e6c3d4b47af142",
+  "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+  "lake-manifest.json": "6a652cb0dd93bb3e226b2f9a8f0b779f869ddd7714c903aa33f902c445d753f1",
+  "ContinuousReformulation/BinaryEncoding.lean": "04314fdc539ef0c1f45f58f90ca74b179d02327ff94a5e535c4adcf1747c2fa6",
+  "ContinuousReformulation/BinaryOnly.lean": "05cd364d98bc7477668ae4066d0f1316ddad7f49b2f8bb7583d39cfb0a0de0e9",
+  "ContinuousReformulation/ClassicalOptimality.lean": "1fd25935aebdea0a9abded971bfa68af75e19211943d9a4e94648bb947449b7c",
+  "ContinuousReformulation/ClosedCone.lean": "6c5d46198ec790dcf03d2fe4a8fe9217810e36b389fab59add5e6226d9dcedfd",
+  "ContinuousReformulation/ConicCaratheodory.lean": "af3b15e35d247fb691e48bcbbefb7f3728ca48ed3b658414e732ba47f47d1068",
+  "ContinuousReformulation/ConstraintQualifications.lean": "ad8a5354f2150eca09e734f86567d8b301d46c2d53a9e982e9c5640d73ae23e5",
+  "ContinuousReformulation/Farkas.lean": "40a2a01417ae6251c9920a09451e63b0fb8aee4216cdd460874090548030b5d0",
+  "ContinuousReformulation/GDP.lean": "c4682808edb42b15115b9c01bb4d145f10bf0f427863be8c9eacf8babc90eddf",
+  "ContinuousReformulation/KKT.lean": "92619d956d21a6cc8592ff89d7e0571f4bdab6c621f7dede4681ba985695ebfe",
+  "ContinuousReformulation/Model.lean": "33ca8c804c7959993d01f80de7e20bb044350075e06e2f3f3e6152f191e88d40",
+  "ContinuousReformulation/MultiplierElimination.lean": "1b6ee5511cc423a96ebb7180b7ba5e729854fda0d56096163fc0b33faa6b6697",
+  "ContinuousReformulation/SlackExtension.lean": "902482b0c1f5fb537dbbf0737f7e6536c4c44e749fc8b15afd28b215ee455654",
+  "ContinuousReformulation/TangentTools.lean": "029804e03ba8bebf17db04c4ac717618a28572639a7f90fcc40e0092e54cb191"
+}

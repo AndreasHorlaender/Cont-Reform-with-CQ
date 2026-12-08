@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "directory": "../lean",
+  "lean": "v4.34.0",
+  "build": {
+    "command": "lake build",
+    "exit_code": 0,
+    "fresh_project_build": true
+  },
+  "axiom_audit": {
+    "command": "lake env lean Audit.lean",
+    "exit_code": 0,
+    "theorem_declarations_checked": 273,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "proof_modules": 20,
+  "proof_module_lines": 3480,
+  "manuscript_modified": false
+}

@@ -18,6 +18,9 @@ compared with `SCIP` and `SCIP-FF` (SCIP stopped at the first feasible point).
     `new_instance_set_info.csv` gives the instance data.
 - `data/instances_653.zip` contains the 653 instances (MINLPLib, as Pyomo models).
 - `results/RESULTS_new_instance_set_with_repair.csv` contains the results of the study.
+- `lean/` contains the Lean 4 formalization of the mathematical results of the paper
+  (Lean and mathlib v4.34.0). It is independent of the numerical code; build instructions and
+  the map from the paper's results to the Lean declarations are in `lean/README.md`.
 
 ## Setup
 

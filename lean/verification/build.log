@@ -1,0 +1,57 @@
+✔ [3247/3270] Built ContinuousReformulation.Model (2.0s)
+✔ [3248/3270] Built ContinuousReformulation.ConicCaratheodory (2.4s)
+✔ [3249/3270] Built ContinuousReformulation.GDP (2.3s)
+✔ [3250/3270] Built ContinuousReformulation.ConstraintQualifications (2.8s)
+✔ [3251/3270] Built ContinuousReformulation.ClosedCone (3.4s)
+✔ [3252/3270] Built ContinuousReformulation.MPCC (4.3s)
+✔ [3253/3270] Built ContinuousReformulation.Farkas (3.5s)
+✔ [3254/3270] Built ContinuousReformulation.TangentTools (4.5s)
+✔ [3255/3270] Built ContinuousReformulation.ClassicalOptimality (2.2s)
+✔ [3256/3270] Built ContinuousReformulation.KKT (2.4s)
+✔ [3257/3270] Built ContinuousReformulation.ClassicalKKT (2.5s)
+✔ [3258/3270] Built ContinuousReformulation.SlackExtension (3.4s)
+✔ [3259/3270] Built ContinuousReformulation.MultiplierElimination (2.5s)
+✔ [3260/3270] Built ContinuousReformulation.GDPReformulation (3.9s)
+✔ [3261/3270] Built ContinuousReformulation.KKTTheorem (2.4s)
+✔ [3262/3270] Built ContinuousReformulation.BinaryOnly (2.6s)
+✔ [3263/3270] Built ContinuousReformulation.TangentConeSequences (2.4s)
+✔ [3264/3270] Built ContinuousReformulation.BinaryEncoding (2.2s)
+✔ [3265/3270] Built ContinuousReformulation.Subproblems (2.5s)
+✔ [3266/3270] Built ContinuousReformulation.IntegerExtension (2.1s)
+✔ [3267/3270] Built ContinuousReformulation (1.6s)
+ℹ [3269/3270] Built Audit (2.0s)
+info: Audit.lean:11:0: Axiom audit passed for 273 project theorems.
+info: Audit.lean:28:0: 'ContinuousReformulation.Problem.licq_of_clicq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:29:0: 'ContinuousReformulation.Problem.mfcq_of_cmfcq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:30:0: 'ContinuousReformulation.Problem.acq_of_cacq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:31:0: 'ContinuousReformulation.Problem.kkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:32:0: 'ContinuousReformulation.Problem.kkt_iff_exists_reformulatedKKT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Audit.lean:33:0: 'ContinuousReformulation.NLP.kkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:34:0: 'ContinuousReformulation.Problem.excluded_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:35:0: 'ContinuousReformulation.Problem.kkt_iff_subproblem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:36:0: 'ContinuousReformulation.Problem.mpcc_not_licq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:37:0: 'ContinuousReformulation.Problem.mpcc_not_mfcq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:38:0: 'ContinuousReformulation.Problem.cacq_addConstraints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:39:0: 'ContinuousReformulation.Problem.clicq_addInequalities_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:40:0: 'ContinuousReformulation.Problem.cmfcq_addInequalities_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:41:0: 'ContinuousReformulation.GDP.feasible_iff_exists_slacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:42:0: 'ContinuousReformulation.GDPRef.Data.ref_feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:43:0: 'ContinuousReformulation.GDPRef.Data.licq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:44:0: 'ContinuousReformulation.GDPRef.Data.mfcq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:45:0: 'ContinuousReformulation.GDPRef.Data.acq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:46:0: 'ContinuousReformulation.SlackExtension.licq_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:47:0: 'ContinuousReformulation.SlackExtension.mfcq_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:48:0: 'ContinuousReformulation.SlackExtension.acq_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:49:0: 'ContinuousReformulation.bounded_int_binary_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:50:0: 'ContinuousReformulation.integer_interval_iff_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:51:0: 'ContinuousReformulation.exists_encoding_above_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:52:0: 'ContinuousReformulation.relaxed_bound_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:53:0: 'ContinuousReformulation.IntProblem.encoded_feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:54:0: 'ContinuousReformulation.IntProblem.kkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:55:0: 'ContinuousReformulation.posTangentConeAt_eq_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:56:0: 'ContinuousReformulation.Problem.cacq_iff_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:57:0: 'ContinuousReformulation.Problem.acq_iff_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3270 jobs).
+lake build  41,91s user 26,56s system 244% cpu 28,038 total
