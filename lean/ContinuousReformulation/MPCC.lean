@@ -2,7 +2,7 @@ import ContinuousReformulation.ConstraintQualifications
 
 /-! # The classic MPCC reformulation violates LICQ and MFCQ
 
-Source: `remark:novelty_ref` in `paper/problem_statement.tex`. The MPCC
+Source: `remark:novelty_ref` in `problem_statement.tex` of the paper's LaTeX sources. The MPCC
 reformulation is `prob:MBNLP_ref` with the additional bounds `0 ≤ x_i ≤ 1`,
 `i ∈ B`. It is encoded as a `Problem` with these bounds as extra inequalities;
 its `Problem.LICQ` and `Problem.MFCQ` then include the binary equations

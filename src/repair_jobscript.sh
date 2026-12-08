@@ -14,9 +14,6 @@ module purge
 module load miniforge3/latest
 module load scip/10
 unset PYTHONPATH
-#module load gurobi/12.0
-#module load ilog/22.1
-#export PYTHONPATH=/software/ilog/22.1.1/cplex/python/3.10/x86-64_linux
 
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1

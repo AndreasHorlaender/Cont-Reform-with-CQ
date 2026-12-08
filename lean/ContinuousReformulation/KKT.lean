@@ -4,7 +4,7 @@ import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 /-! # The KKT conditions `eq:KKT_final` of the mixed-binary problem
 
-Source: `paper/kkt_conditions.tex`. This file only defines the reduced KKT system
+Source: `kkt_conditions.tex` of the paper's LaTeX sources. This file only defines the reduced KKT system
 and its ingredients. Theorem `theorem:KKT` itself is proved in `KKTTheorem.lean`
 along the route of the paper: via the continuous reformulation, Theorems
 `theorem:LICQ`--`theorem:ACQ`, and the classical KKT theorem.

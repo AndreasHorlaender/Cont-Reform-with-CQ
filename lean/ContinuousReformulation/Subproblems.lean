@@ -2,7 +2,7 @@ import ContinuousReformulation.KKTTheorem
 
 /-! # Continuous subproblems for fixed binary assignments
 
-Source: the remark after `theorem:KKT` in `paper/kkt_conditions.tex`.
+Source: the remark after `theorem:KKT` in `kkt_conditions.tex` of the paper's LaTeX sources.
 
 * `subproblem b` is the NLP in the continuous variables obtained by fixing
   `x_B = b`. Its LICQ, MFCQ, and ACQ at `c` are exactly C-LICQ, C-MFCQ, and

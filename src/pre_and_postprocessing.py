@@ -80,19 +80,3 @@ class Pre_and_Postprocessor:
 
         del self.m_approx
         return self.init_values, self.term_cond_relax
-    
-    
-    
-    
-    
-    def postprocessing(self):
-        print("Rel Gap ausrechnen zur optimalen Lösung auf der Website (der Library)")
-        print("TODO: round values for the binary variables in the postprocessing step!")
-        print("")
-        print("Write that we changed the initial values for all binary vars in each .py file to zero. This does not matter because we change it later anyway but if the initial value is fractional, we get an error while reading the file(s)")
-        print("")
-        print("If primal feasibility improves and dual infeasibility does not, than this is often when LICQ is nearly violated, i.e., the KKT system has no unique solution. Then apply the epsilon trick for those instances. They usually get the termination condition maxIterations.")
-        print("")
-        print("Andere NLP Solver benutzen, die es in Pyomo gibt.")
-        
-        

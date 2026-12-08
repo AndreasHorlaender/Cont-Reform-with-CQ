@@ -75,7 +75,7 @@ class Result_Analyzer():
         with open('../results/csv/' + self.result_file + '.csv','a', newline='') as csvfile:
             writer = csv.writer(csvfile, delimiter=';')
             
-            if os.stat('../results/csv/' + self.result_file + '.csv').st_size == 0: #wenn die Datei leer ist
+            if os.stat('../results/csv/' + self.result_file + '.csv').st_size == 0:
                 writer.writerow(header)
             writer.writerow(data)
             

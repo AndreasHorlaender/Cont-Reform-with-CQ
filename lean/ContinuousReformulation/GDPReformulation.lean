@@ -4,7 +4,7 @@ import ContinuousReformulation.KKT
 
 /-! # The continuous reformulation `prob:GDP_ref` of a GDP and its CQs
 
-Source: `remark:GDP` in `paper/gdp.tex`. Problem `prob:GDP_ref` is formalized
+Source: `remark:GDP` in `gdp.tex` of the paper's LaTeX sources. Problem `prob:GDP_ref` is formalized
 literally as an instance of `Problem` (i.e. of `prob:MBNLP`, whose reformulation
 `prob:MBNLP_ref` it is): its continuous variables are `(x_C, ξ, η)`, its binary
 variables are `x_B`, its inequalities are `prob:GDP_ref_local_g` together with the

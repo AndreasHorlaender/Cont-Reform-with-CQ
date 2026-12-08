@@ -49,3 +49,6 @@ the instance `alan`. Without `SUBMIT=1`, `submit_new_set_jobs.sh` only prints th
 ```bash
 bash submit_new_set_jobs.sh names_new_instance_set_653.txt
 ```
+
+The Slurm scripts in `src/` contain the module names, library paths, and the working directory of the
+cluster on which the study was run; adapt these to your own cluster before submitting jobs.

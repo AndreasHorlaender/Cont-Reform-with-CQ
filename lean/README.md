@@ -2,7 +2,7 @@
 
 Lean 4 formalization of **A Continuous Reformulation for MBNLPs Satisfying
 Constraint Qualifications**, by Andreas Horländer, Martin Schmidt, and
-Johannes Thürauf, using the LaTeX sources in `../paper/` as of 8 December 2026.
+Johannes Thürauf, using the LaTeX sources of the paper as of 8 December 2026.
 
 All four numbered theorems are proved. Theorem `theorem:KKT` is proved along
 the route of the paper: through the continuous reformulation, Theorems
@@ -125,6 +125,5 @@ assumptions. In particular, the ACQ result does not assume MFCQ or LICQ.
 ## Provenance
 
 `source-manifest.json` records manuscript hashes, repository revision, and exact
-dependency versions. `RESEARCH_LOG.md` records the mathematical review and the
-verification procedure. `NOTICE.md` identifies the two adapted Optlib modules
+dependency versions. `NOTICE.md` identifies the two adapted Optlib modules
 and their Apache-2.0 license. Other modules are specific to this formalization.

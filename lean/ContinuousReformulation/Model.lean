@@ -8,7 +8,7 @@ import Mathlib.Tactic
 /-!
 # The mixed-binary problem and its continuous reformulation
 
-Source: `paper/problem_statement.tex`, including Definition `definition:C-CQ`.
+Source: `problem_statement.tex` of the paper's LaTeX sources, including Definition `definition:C-CQ`.
 The coordinate partition is represented by a product of two finite real spaces.
 Differentials are continuous linear functionals; this avoids a choice of inner product.
 -/
